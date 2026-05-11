@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jan Seva Kendra | CSC Center | Aadhaar PAN Banking Services</title>
+  <meta name="description"
+    content="Trusted Jan Seva Kendra offering Aadhaar, PAN Card, banking CSP, AEPS, bill payments. Fast & secure government services.">
+  <meta name="keywords"
+    content="Jan Seva Kendra, CSC, Aadhaar, PAN Card, AEPS, banking CSP, जन सेवा केंद्र, सरकारी सेवाएं">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { poppins: ['Poppins', 'sans-serif'] },
+          colors: {
+            primary: { 50: '#eff6ff', 500: '#3b82f6', 600: '#2563eb', 700: '#1d4ed8' },
+            whatsapp: { 500: '#25D366', 600: '#20BA5A' }
+          },
+          animation: {
+            'fade-in': 'fadeIn 1s ease-in-out',
+            'slide-up': 'slideUp 0.8s ease-out',
+            'float': 'float 3s ease-in-out infinite'
+          },
+          keyframes: {
+            fadeIn: { '0%': { opacity: '0', transform: 'translateY(20px)' }, '100%': { opacity: '1', transform: 'translateY(0)' } },
+            slideUp: { '0%': { opacity: '0', transform: 'translateY(30px)' }, '100%': { opacity: '1', transform: 'translateY(0)' } },
+            float: { '0%, 100%': { transform: 'translateY(0px)' }, '50%': { transform: 'translateY(-10px)' } }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap');
+
+    :root {
+      --primary-500: #3b82f6;
+      --whatsapp-500: #25D366;
+    }
+
+    [lang="hi"] {
+      font-family: 'Noto Sans Devanagari', Poppins, sans-serif;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .hero-gradient {
+      background: linear-gradient(135deg, var(--primary-500), #1d4ed8);
+    }
+
+    .service-card {
+      transition: all 0.3s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+    }
+
+    .btn-primary {
+      background: var(--primary-500);
+      transition: all 0.3s ease;
+    }
+
+    .btn-primary:hover {
+      background: #2563eb;
+      transform: translateY(-2px);
+    }
+
+    .btn-whatsapp {
+      background: var(--whatsapp-500);
+      transition: all 0.3s ease;
+    }
+
+    .btn-whatsapp:hover {
+      background: #20BA5A;
+      transform: translateY(-2px);
+    }
+
+    .floating-whatsapp {
+      animation: pulse 2s infinite;
+      box-shadow: 0 10px 30px rgba(37, 211, 102, 0.4);
+    }
+
+    @keyframes pulse {
+      0% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+      }
+
+      70% {
+        box-shadow: 0 0 0 20px rgba(37, 211, 102, 0);
+      }
+
+      100% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+      }
+    }
+
+    .accordion-item {
+      overflow: hidden;
+    }
+
+    .accordion-content {
+      max-height: 0;
+      transition: max-height 0.3s ease;
+    }
+
+    .accordion-item.active .accordion-content {
+      max-height: 500px;
+    }
+  </style>
+</head>
+
+<body class="bg-gray-50 text-gray-900 antialiased">
+
+  <!-- Loading Screen -->
+  <div id="loading" class="fixed inset-0 bg-white z-50 flex items-center justify-center">
+    <div class="w-16 h-16 border-4 border-primary-500 border-t-transparent rounded-full animate-spin"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm border-b border-gray-100">
+    <!-- Top Bar -->
+    <div
+      class="bg-gradient-to-r from-blue-600 to-blue-700 text-white text-sm py-3 px-6 hidden lg:flex items-center justify-between">
+      <div class="flex items-center gap-4">
+        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+          <path fill-rule="evenodd"
+            d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" />
+        </svg>
+        <span>Mon-Sun: 9:00 AM - 8:00 PM</span>
+      </div>
+      <div>
+        <p class="text-sm text-white font-medium" data-i18n="Arun Bahadur Singh">Arun Bahadur Singh</p>
+      </div>
+      <a href="tel:+918353918040" class="flex items-center gap-2 hover:text-blue-100">
+        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+          <path
+            d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
+        </svg>
+        +91 83539 18040
+      </a>
+    </div>
+
+    <!-- Main Navbar -->
+    <nav class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <!-- Logo -->
+      <div class="flex items-center gap-3">
+        <div
+          class="w-14 h-14 bg-gradient-to-br from-blue-500 to-blue-600 rounded-2xl flex items-center justify-center shadow-lg">
+          <span class="text-2xl font-bold text-white">JSK</span>
+        </div>
+        <div>
+          <h1 class="text-2xl font-bold bg-gradient-to-r from-blue-600 to-blue-700 bg-clip-text text-transparent">Jan
+            Seva Kendra</h1>
+          <p class="text-xs text-gray-500 font-medium" data-i18n="CSC Center">CSC Center</p>
+          <p class="text-lg text-gray-500 font-medium" data-i18n="Arun Bahadur Singh">Arun Bahadur Singh</p>
+        </div>
+      </div>
+
+      <!-- Desktop Menu -->
+      <div class="hidden lg:flex items-center gap-8">
+        <div class="flex gap-2">
+          <a href="#home"
+            class="nav-link px-3 py-2 text-lg font-medium text-gray-700 hover:text-blue-600 relative group transition-all">Home</a>
+          <a href="#services"
+            class="nav-link px-3 py-2 text-lg font-medium text-gray-700 hover:text-blue-600 relative group transition-all">Services</a>
+          <a href="#about"
+            class="nav-link px-3 py-2 text-lg font-medium text-gray-700 hover:text-blue-600 relative group transition-all">Why
+            Us</a>
+          <a href="#contact"
+            class="nav-link px-3 py-2 text-lg font-medium text-gray-700 hover:text-blue-600 relative group transition-all">Contact</a>
+        </div>
+        <button id="langToggle"
+          class="px-4 py-2 text-sm font-semibold text-blue-600 border border-blue-200 rounded-xl hover:bg-blue-50 transition-all flex items-center gap-2">
+          हिंदी
+        </button>
+        <a href="tel:+918353918040" class="btn-primary text-sm px-6 py-3 flex items-center gap-2">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+            <path
+              d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
+          </svg>
+          Call Now
+        </a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobileMenuBtn" class="lg:hidden p-2 rounded-xl hover:bg-gray-100">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="lg:hidden bg-white border-t border-gray-100 hidden">
+      <div class="px-6 py-8 space-y-2">
+        <a href="#home"
+          class="block py-3 px-4 text-lg font-semibold text-gray-700 hover:text-blue-600 border-l-4 border-transparent hover:border-blue-600">Home</a>
+        <a href="#services"
+          class="block py-3 px-4 text-lg font-semibold text-gray-700 hover:text-blue-600 border-l-4 border-transparent hover:border-blue-600">Services</a>
+        <a href="#about"
+          class="block py-3 px-4 text-lg font-semibold text-gray-700 hover:text-blue-600 border-l-4 border-transparent hover:border-blue-600">Why
+          Us</a>
+        <a href="#contact"
+          class="block py-3 px-4 text-lg font-semibold text-gray-700 hover:text-blue-600 border-l-4 border-transparent hover:border-blue-600">Contact</a>
+
+        <!-- Added Language Toggle for Mobile -->
+        <div class="pt-4 flex flex-col gap-4">
+          <button id="langToggle"
+            class="w-full px-4 py-4 text-lg font-semibold text-blue-600 border border-blue-200 rounded-xl hover:bg-blue-50 transition-all flex items-center justify-center gap-2">
+            🌐 हिंदी
+          </button>
+
+          <a href="tel:+918353918040" class="w-full btn-primary justify-center text-lg py-4 flex items-center gap-2">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+              <path
+                d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
+            </svg>
+            Call Now
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-gradient text-white min-h-screen relative overflow-hidden pt-24">
+    <div
+      class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBvcGFjaXR5PSIwLjEiPjxjaXJjbGUgY3g9IjMwIiBjeT0iMzAiIHI9IjEiIGZpbGw9IiNGRkYiLz48L2c+PC9zdmc+')] opacity-20">
+    </div>
+
+    <div
+      class="max-w-7xl mx-auto px-6 py-20 relative z-10 flex flex-col lg:flex-row items-center justify-between min-h-screen">
+      <!-- Content -->
+      <div class="lg:w-1/2 text-center lg:text-left mb-12 lg:mb-0 animate-fade-in">
+        <div class="inline-block bg-white/20 backdrop-blur-sm rounded-2xl px-6 py-3 mb-8 border border-white/30">
+          <span class="text-lg font-semibold">✅ CSC Certified Center</span>
+        </div>
+        <h1 id="hero-title" class="text-5xl lg:text-7xl font-bold mb-6 leading-tight">All Government & Banking Services
+          Available Here</h1>
+        <p id="hero-subtitle" class="text-xl lg:text-2xl text-blue-100 mb-12 max-w-2xl mx-auto lg:mx-0">Your trusted
+          one-stop solution for Aadhaar, PAN, banking, and government services</p>
+
+        <!-- CTA Buttons -->
+        <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mb-12 max-w-md mx-auto lg:mx-0">
+          <a href="tel:+918353918040" class="btn-primary text-lg px-8 py-5 shadow-xl flex-1 justify-center">
+            📞 Call Now
+          </a>
+          <a href="https://wa.me/918353918040?text=Hello%2C%20I%20need%20assistance%20with%20services."
+            class="btn-whatsapp text-lg px-8 py-5 shadow-xl flex-1 justify-center">
+            <div class="flex items-center justify-center gap-2">
+              <img
+                src="https://images.icon-icons.com/1753/PNG/512/iconfinder-social-media-applications-23whatsapp-4102606_113811.png"
+                alt="WhatsApp" class="w-6 h-6 ml-2" />
+              <span>WhatsApp</span>
+            </div>
+          </a>
+        </div>
+
+        <a href="#contact"
+          class="text-lg font-semibold text-blue-100 hover:text-white flex items-center gap-3 mx-auto lg:mx-0 group">
+          📍 Get Directions <span class="group-hover:translate-x-2 transition-transform">→</span>
+        </a>
+      </div>
+
+      <!-- Hero Image -->
+      <div class="lg:w-1/2">
+        <div
+          class="w-80 h-80 lg:w-[450px] lg:h-[450px] bg-white/20 backdrop-blur-xl rounded-3xl p-12 mx-auto shadow-2xl border border-white/30 animate-float">
+          <div
+            class="w-full h-full bg-gradient-to-br from-white/50 to-transparent rounded-2xl flex items-center justify-center">
+            <div class="text-center">
+              <div
+                class="w-24 h-24 bg-gradient-to-br from-green-400 to-blue-500 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-2xl">
+                <span class="text-3xl">🏛️</span>
+              </div>
+              <div class="space-y-2">
+                <div class="h-2 bg-white/70 rounded-full animate-pulse mx-6"></div>
+                <div class="h-2 bg-white/50 rounded-full animate-pulse mx-10 delay-200"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="py-24 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-20">
+        <h2 id="services-title"
+          class="text-5xl lg:text-6xl font-bold bg-gradient-to-r from-gray-900 to-gray-700 bg-clip-text text-transparent mb-6 leading-normal lg:leading-[6rem]">
+          Our Services</h2>
+        <div class="w-24 h-1 bg-gradient-to-r from-blue-500 to-blue-600 mx-auto rounded-full"></div>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Government Services -->
+        <div class="service-card bg-white rounded-3xl p-8">
+          <div class="flex items-center gap-4 mb-6">
+            <div
+              class="w-16 h-16 bg-gradient-to-br from-blue-500 to-blue-600 rounded-2xl flex items-center justify-center">
+              <span class="text-2xl">👥</span>
+            </div>
+            <div>
+              <h3 id="govt-title" class="text-2xl font-bold text-gray-900 mb-2">Government Services</h3>
+              <span class="text-sm text-gray-500">सारकारी सेवाएं</span>
+            </div>
+          </div>
+          <div class="space-y-3 mb-8">
+            <div class="flex items-center gap-3 p-4 bg-gray-50 rounded-xl hover:bg-white border-l-4 border-blue-500">
+              <span class="text-xl">🆔</span>
+              <span id="aadhaar" class="font-semibold">Aadhaar Assistance</span>
+            </div>
+            <div
+              class="flex items-center gap-3 p-4 bg-gray-50 rounded-xl hover:bg-white border-l-4 border-transparent hover:border-blue-500">
+              <span class="text-xl">🆔</span>
+              <span id="pan" class="font-semibold">PAN Card</span>
+            </div>
+            <div
+              class="flex items-center gap-3 p-4 bg-gray-50 rounded-xl hover:bg-white border-l-4 border-transparent hover:border-blue-500">
+              <span class="text-xl">📄</span>
+              <span id="income" class="font-semibold">Income Certificate</span>
+            </div>
+          </div>
+          <a href="https://wa.me/918353918040?text=नमस्ते%2C%20मुझे%20आधार%20कार्ड%20की%20सेवा%20चाहिए।">
+            <div class="flex items-center justify-center gap-2 w-full btn-whatsapp text-lg py-4">
+              <img
+                src="https://images.icon-icons.com/1753/PNG/512/iconfinder-social-media-applications-23whatsapp-4102606_113811.png"
+                alt="WhatsApp Now" class="w-6 h-6 ml-2" />
+              <span>WhatsApp Now</span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Banking Services -->
+        <div class="service-card bg-white rounded-3xl p-8">
+          <div class="flex items-center gap-4 mb-6">
+            <div
+              class="w-16 h-16 bg-gradient-to-br from-green-500 to-green-600 rounded-2xl flex items-center justify-center">
+              <span class="text-2xl">💳</span>
+            </div>
+            <div>
+              <h3 id="banking-title" class="text-2xl font-bold text-gray-900 mb-2">Banking Services</h3>
+              <span class="text-sm text-gray-500">बैंकिंग सेवाएं</span>
+            </div>
+          </div>
+          <div class="space-y-3 mb-8">
+            <div class="flex items-center gap-3 p-4 bg-gray-50 rounded-xl hover:bg-white border-l-4 border-green-500">
+              <span class="text-xl">🏧</span>
+              <span id="aeps" class="font-semibold">AEPS</span>
+            </div>
+            <div
+              class="flex items-center gap-3 p-4 bg-gray-50 rounded-xl hover:bg-white border-l-4 border-transparent hover:border-green-500">
+              <span class="text-xl">💰</span>
+              <span id="cash" class="font-semibold">Cash Withdrawal</span>
+            </div>
+            <div
+              class="flex items-center gap-3 p-4 bg-gray-50 rounded-xl hover:bg-white border-l-4 border-transparent hover:border-green-500">
+              <span class="text-xl">💸</span>
+              <span id="transfer" class="font-semibold">Money Transfer</span>
+            </div>
+          </div>
+          <a href="https://wa.me/918353918040?text=नमस्ते%2C%20मुझे%20AEPS%20कैश%20निकासी%20करनी%20है।">
+            <div class="flex items-center justify-center gap-2 w-full btn-whatsapp text-lg py-4">
+              <img
+                src="https://images.icon-icons.com/1753/PNG/512/iconfinder-social-media-applications-23whatsapp-4102606_113811.png"
+                alt="WhatsApp Now" class="w-6 h-6 ml-2" />
+              <span>WhatsApp Now</span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Utility Services -->
+        <div class="service-card bg-white rounded-3xl p-8">
+          <div class="flex items-center gap-4 mb-6">
+            <div
+              class="w-16 h-16 bg-gradient-to-br from-yellow-500 to-yellow-600 rounded-2xl flex items-center justify-center">
+              <span class="text-2xl">⚡</span>
+            </div>
+            <div>
+              <h3 id="utility-title" class="text-2xl font-bold text-gray-900 mb-2">Utility Services</h3>
+              <span class="text-sm text-gray-500">उपयोगिता सेवाएं</span>
+            </div>
+          </div>
+          <div class="space-y-3 mb-8">
+            <div class="flex items-center gap-3 p-4 bg-gray-50 rounded-xl hover:bg-white border-l-4 border-yellow-500">
+              <span class="text-xl">⚡</span>
+              <span id="electricity" class="font-semibold">Electricity Bill</span>
+            </div>
+            <div
+              class="flex items-center gap-3 p-4 bg-gray-50 rounded-xl hover:bg-white border-l-4 border-transparent hover:border-yellow-500">
+              <span class="text-xl">📱</span>
+              <span id="recharge" class="font-semibold">Mobile Recharge</span>
+            </div>
+            <div
+              class="flex items-center gap-3 p-4 bg-gray-50 rounded-xl hover:bg-white border-l-4 border-transparent hover:border-yellow-500">
+              <span class="text-xl">🔥</span>
+              <span id="gas" class="font-semibold">Gas Booking</span>
+            </div>
+          </div>
+          <a href="https://wa.me/918353918040?text=नमस्ते%2C%20मुझे%20बिजली%20बिल%20भरना%20है।">
+            <div class="flex items-center justify-center gap-2 w-full btn-whatsapp text-lg py-4">
+              <img
+                src="https://images.icon-icons.com/1753/PNG/512/iconfinder-social-media-applications-23whatsapp-4102606_113811.png"
+                alt="WhatsApp Now" class="w-6 h-6 ml-2" />
+              <span>WhatsApp Now</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Banking Partners -->
+  <section class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-20">
+        <h2 id="banking-title-main" class="text-4xl lg:text-5xl font-bold text-gray-900 mb-6">Trusted Banking Partners
+        </h2>
+        <p id="banking-subtitle" class="text-xl text-gray-600 max-w-2xl mx-auto">Secure & Trusted Banking Services |
+          सुरक्षित और विश्वसनीय बैंकिंग सेवाएं</p>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="text-center p-8 bg-gray-50 rounded-2xl hover:bg-white hover:shadow-xl transition-all">
+          <div
+            class="w-20 h-20 bg-gradient-to-br from-orange-500 to-orange-600 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg">
+            <span class="text-2xl">🏦</span>
+          </div>
+          <h3 class="text-2xl font-bold text-gray-900 mb-2">PNB CSP</h3>
+        </div>
+        <div class="text-center p-8 bg-gray-50 rounded-2xl hover:bg-white hover:shadow-xl transition-all">
+          <div
+            class="w-20 h-20 bg-gradient-to-br from-blue-500 to-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg">
+            <span class="text-2xl">🏦</span>
+          </div>
+          <h3 class="text-2xl font-bold text-gray-900 mb-2">SBI CSP</h3>
+        </div>
+        <div class="text-center p-8 bg-gray-50 rounded-2xl hover:bg-white hover:shadow-xl transition-all">
+          <div
+            class="w-20 h-20 bg-gradient-to-br from-green-500 to-green-600 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg">
+            <span class="text-2xl">💳</span>
+          </div>
+          <h3 class="text-2xl font-bold text-gray-900 mb-2">AEPS Enabled</h3>
+        </div>
+        <div class="text-center p-8 bg-gray-50 rounded-2xl hover:bg-white hover:shadow-xl transition-all">
+          <div
+            class="w-20 h-20 bg-gradient-to-br from-purple-500 to-purple-600 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg">
+            <span class="text-2xl">🏧</span>
+          </div>
+          <h3 class="text-2xl font-bold text-gray-900 mb-2">Micro ATM</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section id="about" class="py-24 bg-gradient-to-b from-gray-50 to-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-20">
+        <h2 id="why-title"
+          class="text-4xl lg:text-5xl font-bold bg-gradient-to-r from-gray-900 to-gray-700 bg-clip-text text-transparent mb-6 leading-normal lg:leading-[6rem]">
+          Why Choose Us</h2>
+        <p id="why-subtitle" class="text-xl text-gray-600">हमारी पेशेवर सेवा के साथ अंतर अनुभव करें</p>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="text-center p-10 bg-white rounded-3xl shadow-lg hover:shadow-2xl transition-all service-card">
+          <div
+            class="w-20 h-20 bg-gradient-to-br from-green-500 to-green-600 rounded-2xl flex items-center justify-center mx-auto mb-6 text-2xl">
+            ⚡</div>
+          <h3 id="fast" class="text-2xl font-bold text-gray-900 mb-4">Fast Service</h3>
+          <p class="text-gray-600">तेज़ सेवा</p>
+        </div>
+        <div class="text-center p-10 bg-white rounded-3xl shadow-lg hover:shadow-2xl transition-all service-card">
+          <div
+            class="w-20 h-20 bg-gradient-to-br from-blue-500 to-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-6 text-2xl">
+            ✅</div>
+          <h3 id="trusted" class="text-2xl font-bold text-gray-900 mb-4">Trusted Center</h3>
+          <p class="text-gray-600">विश्वसनीय केंद्र</p>
+        </div>
+        <div class="text-center p-10 bg-white rounded-3xl shadow-lg hover:shadow-2xl transition-all service-card">
+          <div
+            class="w-20 h-20 bg-gradient-to-br from-purple-500 to-purple-600 rounded-2xl flex items-center justify-center mx-auto mb-6 text-2xl">
+            👨‍💼</div>
+          <h3 id="experienced" class="text-2xl font-bold text-gray-900 mb-4">Experienced Staff</h3>
+          <p class="text-gray-600">अनुभवी स्टाफ</p>
+        </div>
+        <div
+          class="text-center p-10 bg-white rounded-3xl shadow-lg hover:shadow-2xl transition-all service-card md:col-span-2 lg:col-span-1">
+          <div
+            class="w-20 h-20 bg-gradient-to-br from-emerald-500 to-emerald-600 rounded-2xl flex items-center justify-center mx-auto mb-6 text-2xl">
+            🔒</div>
+          <h3 id="secure" class="text-2xl font-bold text-gray-900 mb-4">Secure Transactions</h3>
+          <p class="text-gray-600">सुरक्षित लेनदेन • Digital Services Under One Roof</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="py-24 bg-white">
+    <div class="max-w-4xl mx-auto px-6">
+      <div class="text-center mb-20">
+        <h2 id="how-title" class="text-4xl lg:text-5xl font-bold text-gray-900 mb-6">How It Works</h2>
+        <p id="how-subtitle" class="text-xl text-gray-600 mb-4">Simple 3-step process | सरल 3-चरण प्रक्रिया</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8 items-center">
+        <div class="text-center p-8">
+          <div
+            class="w-20 h-20 bg-gradient-to-br from-blue-500 to-blue-600 text-white text-3xl rounded-2xl flex items-center justify-center mx-auto mb-6">
+            1</div>
+          <h3 id="step1" class="text-2xl font-bold text-gray-900 mb-4">Select Service</h3>
+          <p id="desc1" class="text-gray-600">Choose from 50+ services</p>
+        </div>
+        <div class="text-center p-8">
+          <div
+            class="w-20 h-20 bg-gradient-to-br from-green-500 to-green-600 text-white text-3xl rounded-2xl flex items-center justify-center mx-auto mb-6">
+            2</div>
+          <h3 id="step2" class="text-2xl font-bold text-gray-900 mb-4">Send Documents</h3>
+          <p id="desc2" class="text-gray-600">WhatsApp पर दस्तावेज भेजें</p>
+        </div>
+        <div class="text-center p-8">
+          <div
+            class="w-20 h-20 bg-gradient-to-br from-purple-500 to-purple-600 text-white text-3xl rounded-2xl flex items-center justify-center mx-auto mb-6">
+            3</div>
+          <h3 id="step3" class="text-2xl font-bold text-gray-900 mb-4">Get Service</h3>
+          <p id="desc3" class="text-gray-600">Visit center or get assistance</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="py-24 bg-gradient-to-b from-gray-50 to-white">
+    <div class="max-w-4xl mx-auto px-6">
+      <div class="text-center mb-15">
+        <h2 id="testimonials-title"
+          class="text-4xl lg:text-5xl font-bold bg-gradient-to-r from-gray-900 to-gray-700 bg-clip-text text-transparent mb-6 leading-normal lg:leading-[6rem]">
+          Happy Customers</h2>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white p-8 rounded-3xl shadow-lg hover:shadow-2xl transition-all">
+          <div class="flex items-center mb-6">
+            <div
+              class="w-16 h-16 bg-gradient-to-br from-blue-500 to-blue-600 rounded-full flex items-center justify-center text-2xl mr-4">
+              👨</div>
+            <div>
+              <h4 class="font-bold text-xl">Ramesh Kumar</h4>
+              <span class="text-gray-500">Local Businessman</span>
+            </div>
+          </div>
+          <p id="testimonial1" class="text-gray-700 italic">"Got my PAN card and Aadhaar update in 30 mins. Very
+            professional!"</p>
+        </div>
+        <div class="bg-white p-8 rounded-3xl shadow-lg hover:shadow-2xl transition-all">
+          <div class="flex items-center mb-6">
+            <div
+              class="w-16 h-16 bg-gradient-to-br from-green-500 to-green-600 rounded-full flex items-center justify-center text-2xl mr-4">
+              👩</div>
+            <div>
+              <h4 class="font-bold text-xl">Priya Sharma</h4>
+              <span class="text-gray-500">Housewife</span>
+            </div>
+          </div>
+          <p id="testimonial2" class="text-gray-700 italic">"Excellent CSP service. Cash withdrawal working perfectly."
+          </p>
+        </div>
+        <div class="bg-white p-8 rounded-3xl shadow-lg hover:shadow-2xl transition-all">
+          <div class="flex items-center mb-6">
+            <div
+              class="w-16 h-16 bg-gradient-to-br from-purple-500 to-purple-600 rounded-full flex items-center justify-center text-2xl mr-4">
+              👴</div>
+            <div>
+              <h4 class="font-bold text-xl">Sharma Ji</h4>
+              <span class="text-gray-500">Retired</span>
+            </div>
+          </div>
+          <p id="testimonial3" class="text-gray-700 italic">"Got Ayushman card without hassle. Helpful staff!"</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-24 bg-white">
+    <div class="max-w-4xl mx-auto px-6">
+      <div class="text-center mb-20">
+        <h2 id="faq-title" class="text-4xl lg:text-5xl font-bold text-gray-900 mb-6">Frequently Asked Questions</h2>
+      </div>
+      <div class="space-y-4">
+        <div class="accordion-item bg-gray-50 rounded-2xl overflow-hidden border border-gray-200">
+          <button class="w-full p-8 text-left font-semibold text-lg hover:bg-white transition-all accordion-header">
+            <span id="faq-q1">What documents for PAN card?</span>
+            <svg class="w-6 h-6 ml-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+          <div class="accordion-content px-8 pb-8">
+            <p id="faq-a1">Aadhaar, photo & form. We guide you completely. | आधार, फोटो और फॉर्म। पूरी प्रक्रिया में
+              मार्गदर्शन।</p>
+          </div>
+        </div>
+        <div class="accordion-item bg-gray-50 rounded-2xl overflow-hidden border border-gray-200">
+          <button class="w-full p-8 text-left font-semibold text-lg hover:bg-white transition-all accordion-header">
+            <span id="faq-q2">Banking timings?</span>
+            <svg class="w-6 h-6 ml-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+          <div class="accordion-content px-8 pb-8">
+            <p id="faq-a2">9 AM - 8 PM, 7 days a week. | सुबह 9 से रात 8 बजे तक, सप्ताह के 7 दिन।</p>
+          </div>
+        </div>
+        <div class="accordion-item bg-gray-50 rounded-2xl overflow-hidden border border-gray-200">
+          <button class="w-full p-8 text-left font-semibold text-lg hover:bg-white transition-all accordion-header">
+            <span id="faq-q3">AEPS cash withdrawal?</span>
+            <svg class="w-6 h-6 ml-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+          <div class="accordion-content px-8 pb-8">
+            <p id="faq-a3">Yes, all major banks supported. | हाँ, सभी प्रमुख बैंकों का समर्थन।</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-24 bg-gradient-to-b from-blue-600 to-blue-700 text-white">
+    <div class="max-w-6xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+      <div>
+        <h2 id="contact-title" class="text-4xl lg:text-5xl font-bold mb-8">Contact Us</h2>
+        <div class="space-y-6 mb-12">
+          <div class="flex items-center gap-4 p-6 bg-white/10 backdrop-blur-sm rounded-2xl">
+            <div class="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center">
+              <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+                <path
+                  d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
+              </svg>
+            </div>
+            <div>
+              <h4 id="phone-label" class="font-semibold text-lg">Phone</h4>
+              <a href="tel:+918353918040" id="phone-number" class="text-2xl font-bold hover:text-blue-200">+91 83539
+                18040</a>
+            </div>
+          </div>
+          <div class="flex items-center gap-4 p-6 bg-white/10 backdrop-blur-sm rounded-2xl">
+            <div class="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center">
+              <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+                <path
+                  d="M17.707 9.293a1 1 0 010 1.414l-7 7a1 1 0 01-1.414 0l-7-7A.997.997 0 012 10V5a3 3 0 013-3h5c.256 0 .512.098.707.293l7 7zM5 6a1 1 0 100-2 1 1 0 000 2z" />
+              </svg>
+            </div>
+            <div>
+              <h4 id="whatsapp-label" class="font-semibold text-lg">WhatsApp</h4>
+              <a href="https://wa.me/918353918040" class="text-2xl font-bold hover:text-green-300">Chat Now</a>
+            </div>
+          </div>
+          <div class="flex items-center gap-4 p-6 bg-white/10 backdrop-blur-sm rounded-2xl">
+            <div class="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center">
+              <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd"
+                  d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z"
+                  clip-rule="evenodd" />
+              </svg>
+            </div>
+            <div>
+              <h4 id="address-label" class="font-semibold text-lg">Address</h4>
+              <p id="address-text" class="text-xl">Shop No. 12, Mahamada Rd, Mahamada Bazar <br>Near Puliya, Mahamda -
+                841406, Bihar</p>
+            </div>
+          </div>
+        </div>
+        <a href="https://maps.app.goo.gl/5U5JqbE85U2Zjrfm7" target="_blank"
+          class="btn-primary w-full lg:w-auto justify-center text-lg px-8 py-4">
+          📍 Get Directions
+        </a>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="bg-white/10 backdrop-blur-xl rounded-3xl p-12 border border-white/20">
+        <h3 class="text-2xl font-bold mb-8">Quick Enquiry</h3>
+        <form class="space-y-6">
+          <div>
+            <input type="text" placeholder="Your Name"
+              class="w-full p-4 rounded-2xl bg-white/80 border border-white/50 focus:outline-none focus:ring-4 focus:ring-blue-500/20 text-lg">
+          </div>
+          <div>
+            <input type="tel" placeholder="Phone Number"
+              class="w-full p-4 rounded-2xl bg-white/80 border border-white/50 focus:outline-none focus:ring-4 focus:ring-blue-500/20 text-lg">
+          </div>
+          <div>
+            <textarea rows="4" placeholder="Service Required..."
+              class="w-full p-4 rounded-2xl bg-white/80 border border-white/50 focus:outline-none focus:ring-4 focus:ring-blue-500/20 text-lg resize-vertical"></textarea>
+          </div>
+          <button type="submit" class="w-full btn-primary text-lg py-5 rounded-2xl shadow-xl font-semibold">Send
+            Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-12">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-12">
+      <div>
+        <div class="flex items-center gap-3 mb-6">
+          <div
+            class="w-12 h-12 bg-gradient-to-br from-blue-500 to-blue-600 rounded-2xl flex items-center justify-center">
+            <span class="text-xl font-bold text-white">JSK</span>
+          </div>
+          <div>
+            <h3 class="text-2xl font-bold">Jan Seva Kendra</h3>
+            <p class="text-gray-400">Trusted CSC Center</p>
+          </div>
+        </div>
+        <p class="text-gray-400 mb-6">Your one-stop solution for all government and banking services.</p>
+      </div>
+
+      <div>
+        <h4 id="footer-services" class="text-xl font-bold mb-6">Services</h4>
+        <ul class="space-y-2 text-gray-400">
+          <li><a href="#services" class="hover:text-white transition-colors">Aadhaar • PAN Card</a></li>
+          <li><a href="#services" class="hover:text-white transition-colors">AEPS • Cash Withdrawal</a></li>
+          <li><a href="#services" class="hover:text-white transition-colors">Bill Payments</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 id="footer-contact" class="text-xl font-bold mb-6">Contact</h4>
+        <div class="space-y-3 text-gray-400">
+          <a href="tel:+918353918040" class="flex items-center gap-3 hover:text-white">📞 +91 83539 18040</a>
+          <a href="https://wa.me/918353918040" class="flex items-center gap-3 hover:text-white">💬 WhatsApp</a>
+          <a href="mailto:info@jansevacentre.com" class="flex items-center gap-3 hover:text-white">✉️ Email</a>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+      <p id="footer-rights">© 2024 Jan Seva Kendra. All rights reserved. | © 2024 जन सेवा केंद्र। सर्वाधिकार सुरक्षित।
+      </p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/918353918040?text=नमस्ते%2C%20जन%20सेवा%20केंद्र%20के%20बारे%20में%20जानकारी%20चाहिए।"
+    class="fixed bottom-6 right-6 w-16 h-16 bg-whatsapp-500 hover:bg-whatsapp-600 text-white rounded-full flex items-center justify-center text-2xl shadow-2xl z-50 floating-whatsapp"
+    target="_blank">
+    <img
+      src="https://images.icon-icons.com/1753/PNG/512/iconfinder-social-media-applications-23whatsapp-4102606_113811.png"
+      alt="WhatsApp" class="w-6 h-6 ml-2" />
+  </a>
+
+  <!-- Scroll to Top -->
+  <button id="scrollTop"
+    class="fixed bottom-24 right-6 w-14 h-14 bg-gray-800 hover:bg-gray-700 text-white rounded-full flex items-center justify-center text-xl shadow-lg z-40 opacity-0 invisible transition-all"
+    style="display: none;">
+    ↑
+  </button>
+
+  <script>
+    // Translations Object
+    const translations = {
+      en: {
+        'hero-title': 'All Government & Banking Services Available Here',
+        'hero-subtitle': 'Your trusted one-stop solution for Aadhaar, PAN, banking, and government services',
+        'services-title': 'Our Services',
+        'govt-title': 'Government Services',
+        'banking-title': 'Banking Services',
+        'utility-title': 'Utility Services',
+        'banking-title-main': 'Trusted Banking Partners',
+        'banking-subtitle': 'Secure & Trusted Banking Services',
+        'why-title': 'Why Choose Us',
+        'why-subtitle': 'Experience the difference with our professional service',
+        'fast': 'Fast Service', 'trusted': 'Trusted Center', 'experienced': 'Experienced Staff', 'secure': 'Secure Transactions',
+        'how-title': 'How It Works', 'how-subtitle': 'Simple 3-step process for all your needs',
+        'step1': 'Select Service', 'step2': 'Send Documents on WhatsApp', 'step3': 'Visit Center or Get Assistance',
+        'desc1': 'Choose from 50+ government and banking services', 'desc2': 'Send required documents via WhatsApp', 'desc3': 'Get your work done quickly',
+        'testimonials-title': 'What Our Customers Say',
+        'testimonial1': 'Got my PAN card and Aadhaar update done in just 30 minutes. Very professional service!',
+        'testimonial2': 'Excellent CSP services. Cash withdrawal and money transfer working perfectly.',
+        'testimonial3': 'Very helpful staff. Got my Ayushman card without any hassle.',
+        'faq-title': 'Frequently Asked Questions',
+        'faq-q1': 'What documents are required for PAN card?', 'faq-a1': 'Aadhaar card, photo, and form. We guide you through the complete process.',
+        'faq-q2': 'What are your banking timings?', 'faq-a2': '9 AM to 8 PM, 7 days a week.',
+        'faq-q3': 'Do you support AEPS cash withdrawal?', 'faq-a3': 'Yes, we support all major banks with AEPS and Micro ATM services.',
+        'contact-title': 'Contact Us',
+        'phone-label': 'Phone', 'whatsapp-label': 'WhatsApp', 'address-label': 'Address',
+        'phone-number': '+91 83539 18040',
+        'address-text': 'Shop No. 12, Mahamada Rd, Mahamada Bazar, Near Puliya, Mahamada - 841406, Bihar',
+        'footer-services': 'Services', 'footer-contact': 'Contact Info',
+        'footer-rights': '© 2024 Jan Seva Kendra. All rights reserved.',
+        'aadhaar': 'Aadhaar Assistance', 'pan': 'PAN Card', 'income': 'Income Certificate',
+        'aeps': 'AEPS', 'cash': 'Cash Withdrawal', 'transfer': 'Money Transfer',
+        'electricity': 'Electricity Bill', 'recharge': 'Mobile Recharge', 'gas': 'Gas Booking'
+      },
+      hi: {
+        'hero-title': 'सभी सरकारी और बैंकिंग सेवाएं यहां उपलब्ध हैं',
+        'hero-subtitle': 'आधार, पैन, बैंकिंग और सरकारी सेवाओं के लिए आपका विश्वसनीय एकमात्र समाधान',
+        'services-title': 'हमारी सेवाएं',
+        'govt-title': 'सरकारी सेवाएं',
+        'banking-title': 'बैंकिंग सेवाएं',
+        'utility-title': 'उपयोगिता सेवाएं',
+        'banking-title-main': 'विश्वसनीय बैंकिंग पार्टनर',
+        'banking-subtitle': 'सुरक्षित और विश्वसनीय बैंकिंग सेवाएं',
+        'why-title': 'हमें क्यों चुनें',
+        'why-subtitle': 'हमारी पेशेवर सेवा के साथ अंतर अनुभव करें',
+        'fast': 'तेज़ सेवा', 'trusted': 'विश्वसनीय केंद्र', 'experienced': 'अनुभवी स्टाफ', 'secure': 'सुरक्षित लेनदेन',
+        'how-title': 'यह कैसे काम करता है', 'how-subtitle': 'आपकी सभी जरूरतों के लिए सरल 3-चरण प्रक्रिया',
+        'step1': 'सेवा चुनें', 'step2': 'व्हाट्सएप पर दस्तावेज भेजें', 'step3': 'केंद्र पर आएं या सहायता लें',
+        'desc1': '50+ सरकारी और बैंकिंग सेवाओं में से चुनें', 'desc2': 'व्हाट्सएप चैट के माध्यम से दस्तावेज भेजें', 'desc3': 'हमारे केंद्र पर जल्दी काम करवाएं',
+        'testimonials-title': 'हमारे ग्राहक क्या कहते हैं',
+        'testimonial1': '30 मिनट में ही मेरा पैन कार्ड और आधार अपडेट हो गया। बहुत पेशेवर सेवा!',
+        'testimonial2': 'उत्कृष्ट सीएसपी सेवाएं। कैश निकासी और मनी ट्रांसफर सही काम कर रहा है।',
+        'testimonial3': 'बहुत सहायक स्टाफ। बिना परेशानी के आयुष्मान कार्ड मिल गया।',
+        'faq-title': 'अक्सर पूछे जाने वाले प्रश्न',
+        'faq-q1': 'पैन कार्ड के लिए कौन से दस्तावेज चाहिए?', 'faq-a1': 'आधार कार्ड, फोटो और फॉर्म। हम पूरी प्रक्रिया में मार्गदर्शन करते हैं।',
+        'faq-q2': 'आपके बैंकिंग समय क्या हैं?', 'faq-a2': 'सुबह 9 बजे से रात 8 बजे तक, सप्ताह के 7 दिन।',
+        'faq-q3': 'क्या आप एईपीएस कैश निकासी करते हैं?', 'faq-a3': 'हाँ, सभी प्रमुख बैंकों के लिए एईपीएस और माइक्रो एटीएम सेवाएं।',
+        'contact-title': 'संपर्क करें',
+        'phone-label': 'फ़ोन', 'whatsapp-label': 'व्हाट्सएप', 'address-label': 'पता',
+        'phone-number': '+91 83539 18040',
+        'address-text': 'दुकान नंबर 12, महामदा रोड, महामदा बाजार, पुलिया के पास, महामदा - 841406, बिहार।',
+        'footer-services': 'सेवाएं', 'footer-contact': 'संपर्क जानकारी',
+        'footer-rights': '© 2024 जन सेवा केंद्र। सर्वाधिकार सुरक्षित।',
+        'aadhaar': 'आधार सहायता', 'pan': 'पैन कार्ड', 'income': 'आय प्रमाण पत्र',
+        'aeps': 'एईपीएस', 'cash': 'कैश निकासी', 'transfer': 'मनी ट्रांसफर',
+        'electricity': 'बिजली बिल', 'recharge': 'मोबाइल रिचार्ज', 'gas': 'गैस बुकिंग'
+      }
+    };
+
+    // Language State
+    let currentLang = localStorage.getItem('lang') || (window.innerWidth < 768 ? 'hi' : 'en');
+    document.documentElement.lang = currentLang;
+
+    // DOM Elements
+    const langToggle = document.getElementById('langToggle');
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const scrollTopBtn = document.getElementById('scrollTop');
+    const loading = document.getElementById('loading');
+    const navLinks = document.querySelectorAll('.nav-link');
+    const accordionHeaders = document.querySelectorAll('.accordion-header');
+
+    // Update all text elements
+    function updateLanguage() {
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (translations[currentLang][key]) el.textContent = translations[currentLang][key];
+      });
+
+      Object.keys(translations[currentLang]).forEach(key => {
+        const el = document.getElementById(key);
+        if (el) el.textContent = translations[currentLang][key];
+      });
+
+      langToggle.textContent = currentLang === 'en' ? 'हिंदी' : 'English';
+      document.documentElement.lang = currentLang;
+      localStorage.setItem('lang', currentLang);
+    }
+
+    // Language Toggle
+    langToggle.addEventListener('click', () => {
+      currentLang = currentLang === 'en' ? 'hi' : 'en';
+      updateLanguage();
+    });
+
+    // Mobile Menu
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Smooth Scrolling
+    navLinks.forEach(link => {
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        const target = document.querySelector(link.getAttribute('href'));
+        target.scrollIntoView({ behavior: 'smooth' });
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    // Accordion
+    accordionHeaders.forEach(header => {
+      header.addEventListener('click', () => {
+        const item = header.parentElement;
+        item.classList.toggle('active');
+
+        const content = item.querySelector('.accordion-content');
+        const icon = header.querySelector('svg');
+
+        if (item.classList.contains('active')) {
+          icon.style.transform = 'rotate(180deg)';
+        } else {
+          icon.style.transform = 'rotate(0deg)';
+        }
+      });
+    });
+
+    // Scroll to Top
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 300) {
+        scrollTopBtn.style.opacity = '1';
+        scrollTopBtn.style.visibility = 'visible';
+        scrollTopBtn.style.display = 'flex';
+      } else {
+        scrollTopBtn.style.opacity = '0';
+        scrollTopBtn.style.visibility = 'hidden';
+      }
+    });
+
+    scrollTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // Loading Screen
+    window.addEventListener('load', () => {
+      setTimeout(() => {
+        loading.style.opacity = '0';
+        setTimeout(() => loading.style.display = 'none', 300);
+      }, 500);
+    });
+
+    // Smooth Scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+
+    // Form Submission
+    document.querySelector('form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      alert('Thank you! We will contact you soon on WhatsApp.');
+    });
+
+    // Initialize
+    updateLanguage();
+
+    // Intersection Observer for animations
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    });
+
+    document.querySelectorAll('.service-card, section').forEach(el => {
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(30px)';
+      el.style.transition = 'all 0.6s ease';
+      observer.observe(el);
+    });
+  </script>
+</body>
+
+</html>
